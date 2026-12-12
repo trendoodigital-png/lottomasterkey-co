@@ -1,0 +1,31 @@
+# Lotto Master Key Review Desk
+
+> Lotto Master Key Review Desk analyses Lotto Master Key's AI and pattern-analysis claims. Independent; affiliate-funded.
+
+## Facts (checked 11 December 2026)
+- AI can summarise lottery history but cannot predict fair, independent draws.
+- Lotto Master Key's method is unpublished; no out-of-sample test results are available.
+- $177 one-time; 60-day refund.
+- Vendor disclaimer: no system can guarantee wins; most players lose money over time.
+
+## Pages
+- [Home](https://lottomasterkey-co.vercel.app/): Lotto Master Key's AI claims analysed: what pattern analysis can do with lottery data, why it can't predict draws, plus price, bonuses and the 60-day refund.
+- [AI lottery marketing claims, decoded](https://lottomasterkey-co.vercel.app/blog/ai-lottery-marketing-claims-decoded/): 'AI-powered', 'mathematical advantage', 'billions of probabilities': what common AI lottery marketing phrases actually mean and what they can't mean.
+- [Overfitting: patterns in random data](https://lottomasterkey-co.vercel.app/blog/overfitting-patterns-in-random-data/): Overfitting is when a model learns noise instead of signal. Why any system trained on lottery history will find patterns that don't carry forward.
+- [What 'high-probability numbers' really means](https://lottomasterkey-co.vercel.app/blog/what-high-probability-numbers-means/): Some lottery tools promise high-probability numbers. In a fair draw, every combination has the same probability. Here's what the phrase can and can't mean.
+- [How to backtest a lottery system honestly](https://lottomasterkey-co.vercel.app/blog/how-to-backtest-a-lottery-system/): How to fairly test any lottery number system: pick rules in advance, test on future draws, compare against random tickets, and count costs.
+- [Smart Picks](https://lottomasterkey-co.vercel.app/focus-areas/smart-picks/): Analysis of Lotto Master Key's Smart Picks algorithm: unpublished method, no evaluation data, and why its expected performance equals random.
+- [Past Results and Frequency Charts](https://lottomasterkey-co.vercel.app/focus-areas/past-results-and-frequency-charts/): Analysis of Lotto Master Key's history and frequency data: descriptive statistics, sampling noise and why counts don't forecast.
+- [Multi-Game Coverage](https://lottomasterkey-co.vercel.app/focus-areas/multi-game-coverage/): Analysis of Lotto Master Key's 100+ games claim: breadth is plausible software-wise, unverified without a list, and irrelevant to odds.
+- [Winner-Planning Guides](https://lottomasterkey-co.vercel.app/focus-areas/winner-planning-guides/): Lotto Master Key's bonus ebooks add non-AI value on taxes, privacy and planning. What they are and how to weigh them.
+- [What Is It](https://lottomasterkey-co.vercel.app/product-overview/): Lotto Master Key seen through an AI lens: what's documented (interface, games claim, price) and what isn't (model, data, accuracy).
+- [How It Works](https://lottomasterkey-co.vercel.app/how-it-works/): How Lotto Master Key's AI is described, what any model can learn from lottery history, and the hard limit set by independent random draws.
+- [Benefits](https://lottomasterkey-co.vercel.app/benefits/): What Lotto Master Key's software genuinely does well: automation, data summaries, multi-game breadth and access, separated from predictive claims.
+- [Lotto Master Key Review](https://lottomasterkey-co.vercel.app/lotto-master-key-review/): Our data-science review of Lotto Master Key: a competent interface wrapped in predictive claims that random draws make impossible. Who it suits.
+- [Pros and Cons](https://lottomasterkey-co.vercel.app/pros-and-cons/): An analyst's Lotto Master Key pros and cons: clean tool, fixed price and refund versus unpublished method, no evaluation data and impossible claims.
+- [Price](https://lottomasterkey-co.vercel.app/price/): Lotto Master Key costs $177 one-time. Thinking of it as a refundable 60-day experiment, plus the $790 reference and bonus stated values.
+- [Where to Buy](https://lottomasterkey-co.vercel.app/where-to-buy/): Where to buy Lotto Master Key: the official page with BuyGoods checkout. Why the official funnel matters for the refund you'll need for testing.
+- [Alternatives](https://lottomasterkey-co.vercel.app/alternatives/): The best alternative to Lotto Master Key is the random baseline: Quick Pick. Same expected performance, zero cost. Other free options compared.
+- [FAQ](https://lottomasterkey-co.vercel.app/faq/): Questions about Lotto Master Key's AI: can it predict draws, does it learn, what data it uses, has it been tested, plus price and refund.
+- [Focus Areas](https://lottomasterkey-co.vercel.app/focus-areas/): Lotto Master Key's four features analysed: the Smart Picks algorithm, history and frequency data, multi-game claims and the bonus ebooks.
+- [Blog](https://lottomasterkey-co.vercel.app/blog/): AI lottery marketing decoded, overfitting in random data, what 'high-probability numbers' means and how to backtest honestly.
